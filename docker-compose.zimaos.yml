@@ -14,7 +14,7 @@
 
 services:
   photonne-tools:
-    image: ghcr.io/photonne/photonne-tools:latest
+    image: ghcr.io/tonnelab/photonne-tools:latest
     container_name: photonne-tools
     restart: unless-stopped
 
